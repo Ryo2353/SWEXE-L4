@@ -1,3 +1,7 @@
+<% if notice %>
+  <p><%= notice %></p>
+<% end %>
+
 <%= form_with url: '/top/login', method: :post, local: true do |f| %>
 <%= f.label :uid, 'ユーザーID' %>
 <%= f.text_field :uid %>
@@ -5,3 +9,5 @@
 <%= f.password_field :pass %>
 <%= f.submit 'ログイン' %>
 <% end %>
+
+<p><%= link_to "アカウント作成", '/users/new' %></p>
